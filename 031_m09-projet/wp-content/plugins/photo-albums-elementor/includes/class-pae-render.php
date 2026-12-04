@@ -95,7 +95,7 @@ class PAE_Render {
 		ob_start();
 		echo '<div class="pae-gallery-wrap"><div class="pae-gallery">';
 		foreach ( $ids as $id ) {
-			$full  = wp_get_attachment_image_url( $id, 'large' );
+			$full  = wp_get_attachment_image_url( $id, 'full' );
 			$thumb = wp_get_attachment_image( $id, 'medium' );
 			if ( ! $full || ! $thumb ) {
 				continue;

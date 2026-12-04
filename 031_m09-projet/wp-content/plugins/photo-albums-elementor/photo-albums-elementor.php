@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Albums Photos pour Elementor
  * Description: Gérez vos albums photos depuis l'administration WordPress et affichez-les automatiquement (derniers albums, page "Photos" complète) avec des widgets Elementor. Ajoutez un nouvel album sans jamais toucher à vos pages.
- * Version:     1.0.0
+ * Version:     1.0.1
  * Author:      Florian Lovis
  * Text Domain: pae
  * Domain Path: /languages
@@ -13,7 +13,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Accès direct interdit.
 }
 
-define( 'PAE_VERSION', '1.0.0' );
+define( 'PAE_VERSION', '1.0.1' );
 define( 'PAE_FILE', __FILE__ );
 define( 'PAE_DIR', plugin_dir_path( __FILE__ ) );
 define( 'PAE_URL', plugin_dir_url( __FILE__ ) );

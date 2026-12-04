@@ -1,5 +1,5 @@
 === Albums Photos pour Elementor ===
-Version: 1.0.0
+Version: 1.0.1
 Requires PHP: 7.4
 Requires at least: WordPress 5.8, Elementor 3.5 (Elementor optionnel)
 
@@ -40,3 +40,11 @@ automatiquement dans les widgets et dans la page d'archive /photos/.
 Utiliser les shortcodes dans n'importe quelle page/article :
 [pae_recent_albums number="4" columns="4"]
 [pae_albums_grid number="0" columns="4"]
+
+== Changelog ==
+
+= 1.0.1 =
+* La visionneuse (lightbox) affiche les photos en taille originale au lieu de la taille "large" (1024 px).
+
+= 1.0.0 =
+* Version initiale.
